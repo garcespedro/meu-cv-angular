@@ -82,3 +82,15 @@
   .sub-section-title { text-align: center; }
   .certificados-grid { grid-template-columns: 1fr; }
 }
+
+.cert-info small {
+  display: block;
+  color: var(--subtitle-color);
+  font-size: 0.8rem;
+  margin-top: 3px;
+}
+
+.cert-info h3 {
+  font-size: 1rem;
+  color: var(--text-color);
+}

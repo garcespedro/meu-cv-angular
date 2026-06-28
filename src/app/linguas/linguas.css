@@ -1,0 +1,110 @@
+.linguas-section {
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--bg-color);
+}
+
+.linguas-table-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin-top: 30px;
+  overflow-x: auto;
+}
+
+.linguas-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fafafa;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.linguas-table thead {
+  background: #1d2640;
+  color: #fff;
+}
+
+.linguas-table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.linguas-table td {
+  padding: 18px 20px;
+  color: #1d2640;
+  border-top: 1px solid #eaeaea;
+  font-size: 0.95rem;
+}
+
+.lingua-nome {
+  font-weight: 500;
+}
+
+.flag {
+  display: inline-block;
+  font-size: 0.7rem;
+  background: #e5e7eb;
+  color: #374151;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-right: 8px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.materna {
+  text-align: center;
+}
+
+.badge-materna {
+  background: #16a34a;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.nivel {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.nivel.a {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.nivel.b {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.nivel.a1 {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.legenda {
+  text-align: center;
+  margin-top: 18px;
+  color: var(--subtitle-color);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .linguas-table th,
+  .linguas-table td {
+    padding: 10px 8px;
+    font-size: 0.85rem;
+  }
+}
